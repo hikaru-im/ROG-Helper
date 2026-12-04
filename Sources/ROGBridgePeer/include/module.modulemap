@@ -1,0 +1,5 @@
+module ROGBridgePeer {
+    header "ROGBridgePeer.h"
+    header "ROGBridgePeerPolicy.h"
+    export *
+}
